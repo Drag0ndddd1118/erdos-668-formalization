@@ -1,6 +1,6 @@
 name = "erdos-668-formalization"
 version = "0.1.0"
-defaultTargets = ["Erdos668", "Proof"]
+defaultTargets = ["Erdos668", "Submission", "Proof"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -13,6 +13,9 @@ rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[lean_lib]]
 name = "Erdos668"
+
+[[lean_lib]]
+name = "Submission"
 
 [[lean_lib]]
 name = "Proof"
