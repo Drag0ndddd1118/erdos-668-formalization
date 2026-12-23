@@ -1,0 +1,11 @@
+Erdős Problem #668 — Pure-Mathlib Lean 4 Formalization
+Copyright 2026 Qin Zhao (@Drag0ndddd1118)
+
+Licensed under the Apache License, Version 2.0.
+
+Mathematical attribution:
+- Problem statement and n = 4 uniqueness observation due to Paul Erdős (1997),
+  recorded at https://www.erdosproblems.com/668 and in the Formal Conjectures
+  statement benchmark (Apache-2.0).
+- All Lean 4 proof modules in this repository (`Erdos668/*.lean`, `Proof.lean`)
+  are original pure-Mathlib developments authored from scratch.
